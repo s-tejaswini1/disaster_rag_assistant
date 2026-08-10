@@ -1,0 +1,16 @@
+# Environment variables and secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local ChromaDB database
+chroma_db/
+
+# OS/editor files
+.vscode/
+.DS_Store
